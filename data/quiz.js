@@ -3,22 +3,28 @@
 // dans les options (champ `c`) et sa citation dans `evidence` de chaque thème.
 // Étiquettes possibles après l'id : ":2022" (programme 2022) ou ":inferred" (position déduite).
 window.QUIZ = {
-  version: "2026-11-17b",
+  version: "2026-12-07",
   sources: {
-    RN22: "https://rassemblementnational.fr/22-mesures",
+    RN22: "https://web.archive.org/web/20220904225252/https://rassemblementnational.fr/22-mesures",
     PS_LP_RET: "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
     MV: "https://www.moneyvox.fr/impot/actualites/110673/140-milliards-economies-ce-quil-faut-retenir-de-intervention-de-marine-le-pen",
     BAM_DET: "https://fr.businessam.be/le-pen-propose-un-echange-conditionnel-pour-la-dissuasion-nucleaire-francaise/",
     PM_UKR: "https://www.parismatch.be/actualites/monde/2026/10/15/presidentielle-francaise-si-elle-arrive-a-lelysee-marine-le-pen-promet-de-couper-laide-a-lukraine-je-ne-prends-personne-en-traitre-EKOIX7JLGZBBTPVJXNLDVDTVXY/",
-    VOT_MEL: "https://votons-2027.fr/candidats/melenchon/programme",
-    LCP_MEL: "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+    MEL_SOCIAL: "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+    MEL_ECO: "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+    MEL_EUROPE: "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+    MEL_MONDE: "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+    MEL_MIGR: "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+    MEL_EDUC: "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+    MEL_ENERGIE: "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+    MEL_SECU: "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
     EP: "https://www.edouardphilippe.fr/programme",
     EP_TRAVAIL: "https://www.edouardphilippe.fr/programme/travail",
     EP_RETRAITES: "https://www.edouardphilippe.fr/programme/retraites",
     EP_DEFENSE: "https://www.edouardphilippe.fr/programme/defense",
     EP_COMPTES: "https://www.edouardphilippe.fr/programme/comptes-publics",
     EP_ENERGIE: "https://www.edouardphilippe.fr/programme/energie",
-    PP: "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+    PP: "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
     LCP_GL: "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
     RFI_GL: "https://www.dakaractu.com/Presidentielle-en-France-Raphael-Glucksmann-presente-son-projet-de-revolution-ecologique_a278006.amp.html",
     NE_AMB: "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
@@ -26,10 +32,16 @@ window.QUIZ = {
     NE_REN: "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
     NE_SANTE: "https://www.unenouvelleenergie.fr/notre-programme/sante/",
     NE_FAQ: "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/",
-    VOT_RET: "https://votons-2027.fr/candidats/retailleau/programme",
+    RET_TRAVAIL: "https://www.avecretailleau.fr/projet/theme/travail",
+    RET_RIA: "https://www.avecretailleau.fr/projet/mesure/faire-gagner-plus-a-ceux-qui-reprennent-un-emploi",
+    RET_ENTREPRISES: "https://www.avecretailleau.fr/projet/theme/industrie-entreprises",
+    RET_PRESTATIONS: "https://www.avecretailleau.fr/projet/mesure/conditionner-les-prestations-sociales-a-cinq-ans-de-sejour",
+    RET_IA: "https://www.avecretailleau.fr/projet/theme/l-ia",
+    RET_PROFS: "https://www.avecretailleau.fr/projet/mesure/concentrer-le-primaire-et-le-college-sur-les-savoirs",
+    RET_ELEC: "https://www.avecretailleau.fr/projet/theme/electricite",
     PS_RET: "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
     LCP_RET: "https://lcp.fr/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de",
-    PS_RET22: "https://www.publicsenat.fr/actualites/non-classe/il-faut-que-la-france-s-affirme-aux-cotes-du-peuple-ukrainien-bruno-retailleau",
+    PS_RET22: "https://www.publicsenat.fr/actualites/politique/il-faut-que-la-france-s-affirme-aux-cotes-du-peuple-ukrainien-bruno-retailleau",
     ATTAL: "https://attalpresident.fr/programme",
     ATTAL_TRAVAIL: "https://attalpresident.fr/programme/travail-salaires",
     ATTAL_RETRAITES: "https://attalpresident.fr/programme/publics/retraites",
@@ -40,24 +52,31 @@ window.QUIZ = {
     ATTAL_SANTE: "https://attalpresident.fr/programme/thematiques/sante",
     ATTAL_FAMILLES: "https://attalpresident.fr/programme?thematique=familles",
     ATTAL_SECURITE: "https://attalpresident.fr/programme?thematique=securite-et-ordre-public",
-    VOT_ATTAL: "https://votons-2027.fr/candidats/attal/programme",
+    ATTAL_ENERGIE: "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+    ATTAL_UKRAINE: "https://attalpresident.fr/programme/mesures/saisir-avoirs-russes-geles",
     D92_RET: "https://www.defense-92.fr/politique/presidentielle-2027-bruno-retailleau-presente-a-nanterre-son-plan-durgence-contre-les-trafics-87292"
   },
   sourceLabels: {
-    RN22: "Rassemblement national, 22 mesures (2022)",
+    RN22: "Rassemblement national, 22 mesures (2022, copie archivée)",
     PS_LP_RET: "Public Sénat, 17/11/2026",
     MV: "MoneyVox / AFP, 06/10/2026",
     BAM_DET: "Business AM, 04/03/2026",
     PM_UKR: "Paris Match, 15/10/2026",
-    VOT_MEL: "L'Avenir en commun 2027 (via Votons-2027)",
-    LCP_MEL: "LCP, 06/11/2026",
+    MEL_SOCIAL: "L'Avenir en commun 2027 : mettre en sécurité sociale",
+    MEL_ECO: "L'Avenir en commun 2027 : une économie au service des besoins",
+    MEL_EUROPE: "L'Avenir en commun 2027 : l'Union européenne",
+    MEL_MONDE: "L'Avenir en commun 2027 : la France dans le monde",
+    MEL_MIGR: "L'Avenir en commun 2027 : migrations",
+    MEL_EDUC: "L'Avenir en commun 2027 : éducation",
+    MEL_ENERGIE: "L'Avenir en commun 2027 : énergie",
+    MEL_SECU: "L'Avenir en commun 2027 : police et sécurité",
     EP: "Programme d'Édouard Philippe",
     EP_TRAVAIL: "Programme d'Édouard Philippe : travail",
     EP_RETRAITES: "Programme d'Édouard Philippe : retraites",
     EP_DEFENSE: "Programme d'Édouard Philippe : défense",
     EP_COMPTES: "Programme d'Édouard Philippe : comptes publics",
     EP_ENERGIE: "Programme d'Édouard Philippe : énergie",
-    PP: "Place publique, « Acte I »",
+    PP: "Place publique, « Acte I » (document PDF)",
     LCP_GL: "LCP, 26/05/2026",
     RFI_GL: "RFI (via Dakaractu), 09/11/2026",
     NE_AMB: "Nouvelle Énergie : une nouvelle ambition française",
@@ -65,7 +84,13 @@ window.QUIZ = {
     NE_REN: "Nouvelle Énergie : générer un renouveau civique",
     NE_SANTE: "Nouvelle Énergie : santé",
     NE_FAQ: "Nouvelle Énergie : FAQ défense",
-    VOT_RET: "Les Républicains (via Votons-2027)",
+    RET_TRAVAIL: "Projet de Bruno Retailleau : travail",
+    RET_RIA: "Projet de Bruno Retailleau : revenu d'incitation à l'activité",
+    RET_ENTREPRISES: "Projet de Bruno Retailleau : industrie et entreprises",
+    RET_PRESTATIONS: "Projet de Bruno Retailleau : prestations sociales",
+    RET_IA: "Projet de Bruno Retailleau : l'IA",
+    RET_PROFS: "Projet de Bruno Retailleau : salaires des professeurs",
+    RET_ELEC: "Projet de Bruno Retailleau : électricité",
     PS_RET: "Public Sénat, 12/10/2026",
     LCP_RET: "LCP, 12/10/2026",
     PS_RET22: "Public Sénat, 23/03/2022",
@@ -80,7 +105,8 @@ window.QUIZ = {
     ATTAL_SANTE: "Programme de Gabriel Attal : santé",
     ATTAL_FAMILLES: "Programme de Gabriel Attal : familles",
     ATTAL_SECURITE: "Programme de Gabriel Attal : sécurité et ordre public",
-    VOT_ATTAL: "Renaissance (via Votons-2027)"
+    ATTAL_ENERGIE: "Programme de Gabriel Attal : plan Messmer II",
+    ATTAL_UKRAINE: "Programme de Gabriel Attal : avoirs russes gelés"
   },
 
   candidates: [
@@ -98,11 +124,11 @@ window.QUIZ = {
       id: "emploi", title: "Emploi et travail", icon: "💼",
       evidence: {
         lepen: { q: "Permettre aux entreprises une hausse des salaires de 10% (jusqu'à 3 smic)", s: "RN22", tag: "2022" },
-        melenchon: { q: "Rétablir immédiatement la durée légale hebdomadaire du temps de travail à 35 heures", s: "VOT_MEL" },
+        melenchon: { q: "Rétablir immédiatement la durée légale hebdomadaire du temps de travail à 35 heures", s: "MEL_SOCIAL" },
         philippe: { q: "Limiter à 12 mois l’indemnisation chômage des moins de 50 ans.", s: "EP_TRAVAIL" },
         glucksmann: { q: "Augmenter le SMIC à 1600 euros net dans les deux ans qui suivent notre accession au pouvoir.", s: "PP" },
         lisnard: { q: "un contrat de travail unique pour les nouveaux emplois, fusionnant CDI et CDD", s: "NE_AMB" },
-        retailleau: { q: "supprimer toutes les cotisations sociales au-delà de 1 623 heures par an", s: "VOT_RET" },
+        retailleau: { q: "Au-delà de 1 623 heures par an, votre rémunération sera majorée selon l'accord d'entreprise et exonérée de cotisations sociales.", s: "RET_TRAVAIL" },
         attal: { q: "Le travail doit payer. Le travail doit permettre de vivre, pas seulement de survivre.", s: "ATTAL_TRAVAIL" }
       },
       questions: [
@@ -133,7 +159,7 @@ window.QUIZ = {
       id: "retraites", title: "Retraites", icon: "🧓",
       evidence: {
         lepen: { q: "Il faudrait avoir cotisé 40 annuités pour ceux qui ont commencé à travailler avant 20 ans", s: "PS_LP_RET", tag: "paraphrase" },
-        melenchon: { q: "Abroger la réforme Macron passant l'âge de départ à la retraite à 64 ans", s: "VOT_MEL" },
+        melenchon: { q: "Abroger la réforme Macron passant l'âge de départ à la retraite à 64 ans", s: "MEL_SOCIAL" },
         philippe: { q: "Porter progressivement l’âge de départ à 65 ans et la durée de cotisation à 45 ans, en moins de dix ans.", s: "EP_RETRAITES" },
         glucksmann: { q: "L'équité exige que ceux qui ont les carrières les plus hachées et les métiers les plus difficiles puissent partir à la retraite plus tôt.", s: "LCP_GL" },
         lisnard: { q: "la norme de l’âge légal de 65 ans est un impératif national urgent", s: "NE_AMB" },
@@ -171,11 +197,11 @@ window.QUIZ = {
       id: "europe", title: "Europe", icon: "🇪🇺",
       evidence: {
         lepen: { q: "baisser significativement la contribution de la France à l'Union européenne (-8,9 milliards nets)", s: "MV", tag: "paraphrase" },
-        melenchon: { q: "Avec nous, la France ne sortira ni de l'Union, ni de la zone euro", s: "VOT_MEL" },
-        philippe: { q: "Créer un prix du carbone aux frontières européennes.", s: "EP_ENERGIE" },
+        melenchon: { q: "Avec nous, la France ne sortira ni de l'Union, ni de la zone euro", s: "MEL_EUROPE" },
+        philippe: { q: "Renforcer le prix du carbone aux frontières européennes.", s: "EP_ENERGIE" },
         glucksmann: { q: "Oeuvrer à la mise en place rapide d'un fonds européen de défense de 500 milliards d'euros via un emprunt commun.", s: "PP" },
         lisnard: { q: "La négociation d’un Traité de démocratisation de l’Europe permettra de revoir la répartition des compétences", s: "NE_DEST" },
-        retailleau: { q: "elle n'imposera jamais plus que ce que l'Europe exige", s: "VOT_RET" },
+        retailleau: { q: "la France n'imposera jamais plus que ce que l'Europe exige", s: "RET_ENTREPRISES" },
         attal: { q: "Un dôme de fer européen, construit avec une coalition de pays volontaires, protégerait contre les missiles et les drones.", s: "ATTAL_DEFENSE" }
       },
       questions: [
@@ -195,7 +221,7 @@ window.QUIZ = {
         ]},
         { id: "q9", step: "solution", text: "Quelle mesure préférez-vous ?", adjacency: [[0,1], [1,2], [2,3], [3,4], [0,6], [1,6]], options: [
           { t: "Un nouveau traité d'ici 2030 avec vote à la majorité, et un fonds de défense de 500 Md€ financé par un emprunt commun", c: ["glucksmann"] },
-          { t: "Achever le marché unique et créer un prix du carbone aux frontières de l'Europe", c: ["philippe"] },
+          { t: "Achever le marché unique et renforcer le prix du carbone aux frontières de l'Europe", c: ["philippe"] },
           { t: "Négocier un traité qui rend des pouvoirs aux États, avec un référendum en cas de blocage", c: ["lisnard"] },
           { t: "Ne jamais imposer plus de normes que ce que l'Europe exige, et exiger la réciprocité dans les accords commerciaux", c: ["retailleau"] },
           { t: "Réduire de 8,9 Md€ la contribution nette de la France au budget européen", c: ["lepen"] },
@@ -208,11 +234,11 @@ window.QUIZ = {
       id: "immigration", title: "Immigration", icon: "🧭",
       evidence: {
         lepen: { q: "Mettre fin à l’immigration de peuplement et au regroupement familial.", s: "RN22", tag: "2022" },
-        melenchon: { q: "Refuser l'application du pacte européen sur la migration et l'asile", s: "VOT_MEL" },
+        melenchon: { q: "Refuser l'application du pacte européen sur la migration et l'asile", s: "MEL_MIGR" },
         philippe: { q: "Division par deux de l’immigration légale", s: "EP" },
         glucksmann: { q: "Non, l'immigration zéro n'est ni souhaitable, ni possible.", s: "LCP_GL" },
         lisnard: { q: "supprimer toute possibilité d’être régularisé après être entré clandestinement sur le territoire", s: "NE_AMB" },
-        retailleau: { q: "les ressortissants étrangers devront justifier de cinq années de résidence en France", s: "VOT_RET" },
+        retailleau: { q: "Conditionner l'accès des étrangers aux prestations sociales à cinq ans de séjour régulier et de travail en France", s: "RET_PRESTATIONS" },
         attal: { q: "accueillir moins pour accueillir mieux", s: "ATTAL_FRONTIERES" }
       },
       questions: [
@@ -245,11 +271,11 @@ window.QUIZ = {
       id: "defense", title: "Défense et dissuasion", icon: "🛡️",
       evidence: {
         lepen: { q: "devraient en contrepartie acheter du matériel militaire français", s: "BAM_DET", tag: "paraphrase" },
-        melenchon: { q: "rejeter le tribut, exigé par les Etats-Unis, de 5 % du PIB consacré aux dépenses de défense", s: "LCP_MEL" },
+        melenchon: { q: "rejeter le tribut, exigé par les États-Unis, de 5 % du PIB consacré aux dépenses de défense", s: "MEL_MONDE" },
         philippe: { q: "Une dissuasion nucléaire modernisée.", s: "EP_DEFENSE" },
         glucksmann: { q: "Proposer à nos partenaires de l'UE d'étendre la dissuasion nucléaire française aux autres pays de l'Union européenne", s: "PP" },
-        lisnard: { q: "cesser de disperser les forces françaises dans des projets communs déséquilibrés", s: "NE_FAQ", tag: "paraphrase" },
-        retailleau: { q: "Nous multiplierons par cinq les moyens de l'IA de défense", s: "VOT_RET" },
+        lisnard: { q: "assumer et de financer notre propre système de combat aérien souverain", s: "NE_FAQ" },
+        retailleau: { q: "Multiplier par cinq les moyens de l’IA de défense.", s: "RET_IA" },
         attal: { q: "Il faut poursuivre et amplifier ce réarmement.", s: "ATTAL_FRONTIERES" }
       },
       questions: [
@@ -272,7 +298,7 @@ window.QUIZ = {
           { t: "Augmenter le budget de la défense et privilégier une stratégie nationale plutôt que des projets européens déséquilibrés", c: ["lisnard"] },
           { t: "Multiplier par cinq les moyens de l'IA de défense", c: ["retailleau"] },
           { t: "Quitter le commandement intégré de l'OTAN, et conditionner la protection nucléaire de nos alliés à l'achat de matériel français", c: ["lepen"] },
-          { t: "Quitter le commandement intégré de l'OTAN et refuser l'objectif de 5 % du PIB pour la défense", c: ["melenchon"] },
+          { t: "Quitter le commandement intégré de l'OTAN puis, par étapes, l'OTAN elle-même, et refuser l'objectif de 5 % du PIB pour la défense", c: ["melenchon"] },
           { t: "Amplifier le réarmement, publier un nouveau Livre blanc de la défense dès 2027, et une dissuasion nucléaire « avancée » ouverte aux Européens", c: ["attal"] }
         ]}
       ]
@@ -281,11 +307,11 @@ window.QUIZ = {
       id: "ukraine", title: "Guerre en Ukraine", icon: "🕊️",
       evidence: {
         lepen: { q: "Mais après nous cesserons l'aide financière à l'Ukraine car nous n'avons plus les moyens de le faire", s: "PM_UKR" },
-        melenchon: { q: "agir pour créer un cadre diplomatique permettant d'obtenir un cessez-le-feu, le retrait des troupes russes", s: "LCP_MEL" },
+        melenchon: { q: "En Ukraine, agir pour créer un cadre diplomatique permettant d’obtenir un cessez-le-feu, le retrait des troupes russes et l’ouverture de négociations pour une paix durable", s: "MEL_MONDE" },
         philippe: { q: "Soutien inébranlable à l’Ukraine", s: "EP" },
         glucksmann: { q: "Augmenter drastiquement l'aide militaire à l'Ukraine qui est notre première ligne de défense", s: "PP" },
         retailleau: { q: "Nous devons fournir une aide qui est une aide avec des armes", s: "PS_RET22", tag: "2022" },
-        attal: { q: "Nous allons continuer sans relâche à soutenir l'Ukraine", s: "ATTAL_FRONTIERES" }
+        attal: { q: "Soutenir l'Ukraine, c'est défendre les intérêts de la France.", s: "ATTAL_UKRAINE" }
       },
       questions: [
         { id: "q16", step: "principe", text: "Face à la guerre en Ukraine, qu'est-ce qui doit guider la France ?", options: [
@@ -301,9 +327,9 @@ window.QUIZ = {
         ]},
         { id: "q18", step: "solution", text: "Quelle mesure préférez-vous ?", options: [
           { t: "Augmenter drastiquement l'aide militaire à l'Ukraine, et soutenir aussi la Moldavie et l'Arménie", c: ["glucksmann"] },
-          { t: "Un soutien plein à l'Ukraine, et le réarmement de la France", c: ["philippe", "attal:inferred"] },
+          { t: "Un soutien plein à l'Ukraine, et le réarmement de la France", c: ["philippe", "attal"] },
           { t: "Continuer à former et équiper l'armée ukrainienne, mais arrêter l'aide financière et lever les sanctions contre la Russie", c: ["lepen"] },
-          { t: "Un cadre diplomatique pour un cessez-le-feu et le retrait des troupes russes, toute modification de frontière étant soumise au vote des populations", c: ["melenchon"] }
+          { t: "Un cadre diplomatique pour un cessez-le-feu, le retrait des troupes russes et une paix durable fondée sur des garanties de sécurité collective", c: ["melenchon"] }
         ]}
       ]
     },
@@ -311,7 +337,7 @@ window.QUIZ = {
       id: "dette", title: "Dette et fiscalité", icon: "💶",
       evidence: {
         lepen: { q: "140 milliards d'euros nets", s: "MV", tag: "paraphrase" },
-        melenchon: { q: "Introduire une garantie d'impôt de 2 % sur le patrimoine des centimillionaires, dite « taxe Zucman »", s: "VOT_MEL" },
+        melenchon: { q: "Introduire une garantie d'impôt de 2 % sur le patrimoine des centimillionaires, dite « taxe Zucman »", s: "MEL_ECO" },
         philippe: { q: "Ne créer aucun nouvel impôt pendant cinq ans.", s: "EP_COMPTES" },
         glucksmann: { q: "Les patrimoines, au-dessus de 100 millions d'euros, seront mis à contribution", s: "RFI_GL" },
         lisnard: { q: "Avec 3417 milliards d’euros la dette atteint désormais 120% du PIB.", s: "NE_DEST" },
@@ -348,11 +374,11 @@ window.QUIZ = {
       id: "education", title: "Éducation", icon: "🎓",
       evidence: {
         lepen: { q: "Remettre au cœur des programmes l’enseignement du français, des mathématiques et de l’histoire.", s: "RN22", tag: "2022" },
-        melenchon: { q: "Étendre la scolarité obligatoire à 18 ans", s: "VOT_MEL" },
+        melenchon: { q: "Étendre la scolarité obligatoire à 18 ans", s: "MEL_EDUC" },
         philippe: { q: "+20 % pour le salaire des professeurs", s: "EP" },
         glucksmann: { q: "Revaloriser le salaire de tous les enseignants de manière continue et planifiée sur 5 ans.", s: "PP" },
         lisnard: { q: "La carte scolaire sera assouplie progressivement puis supprimée", s: "NE_REN" },
-        retailleau: { q: "135 euros nets de plus par mois en début de carrière", s: "VOT_RET" },
+        retailleau: { q: "135 euros nets de plus par mois en début de carrière, jusqu'à 300 en milieu.", s: "RET_PROFS" },
         attal: { q: "nous devons viser moins de 20 élèves par classe comme dans les meilleurs systèmes éducatifs européens", s: "ATTAL_EDUCATION" }
       },
       questions: [
@@ -384,7 +410,7 @@ window.QUIZ = {
       id: "sante", title: "Santé", icon: "🩺",
       evidence: {
         lepen: { q: "Lancer un plan de soutien d’urgence pour la santé de 20 milliards d’euros.", s: "RN22", tag: "2022" },
-        melenchon: { q: "Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits", s: "VOT_MEL" },
+        melenchon: { q: "Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits", s: "MEL_SOCIAL" },
         philippe: { q: "Édouard Philippe ne veut pas diminuer les dépenses de santé, mais mieux dépenser.", s: "EP_COMPTES" },
         glucksmann: { q: "Contrer la financiarisation du système de santé, en finir avec la tarification à l'acte à l'hôpital", s: "PP" },
         lisnard: { q: "Nous voulons supprimer les ARS, transférer les responsabilités aux préfets et aux élus", s: "NE_SANTE" },
@@ -419,10 +445,10 @@ window.QUIZ = {
       id: "social", title: "Protection sociale", icon: "🤝",
       evidence: {
         lepen: { q: "Réserver les aides sociales aux Français", s: "RN22", tag: "2022" },
-        melenchon: { q: "Créer une garantie d'autonomie, qui permettra que nul ne soit privé de sa dignité pour vivre", s: "VOT_MEL" },
-        philippe: { q: "limiter la durée du RSA pour inciter à la reprise du travail", s: "EP_COMPTES" },
+        melenchon: { q: "Créer une garantie d'autonomie, qui permettra que nul ne soit privé de sa dignité pour vivre", s: "MEL_SOCIAL" },
+        philippe: { q: "diminuer de 30 % le nombre d’allocataires du RSA en intensifiant le suivi individuel", s: "EP_COMPTES" },
         lisnard: { q: "Un système de charges patronales négatives pour les embauches de personnes au RSA depuis plus de 2 ans sera créé.", s: "NE_AMB" },
-        retailleau: { q: "perçoit un « RIA Socle » de 300 euros par mois", s: "VOT_RET" },
+        retailleau: { q: "Sans activité ni revenu : 300 euros par mois, complétés par 250 euros dès quinze heures de formation ou de recherche d'emploi.", s: "RET_RIA" },
         attal: { q: "Créer une carte famille monoparentale", s: "ATTAL_FAMILLES" }
       },
       questions: [
@@ -438,8 +464,8 @@ window.QUIZ = {
         ]},
         { id: "q30", step: "solution", text: "Quelle mesure préférez-vous ?", adjacency: [[0,1], [1,2], [2,3], [3,4], [1,5]], options: [
           { t: "Une « garantie d'autonomie » qui porte chaque revenu au seuil de pauvreté (1 337 € par mois pour une personne seule)", c: ["melenchon"] },
-          { t: "Limiter la durée du RSA, et une allocation familiale unique de 350 € dès le premier enfant", c: ["philippe"] },
-          { t: "Une allocation de 300 €, plus 250 € en échange de 15 heures d'activité par semaine, et des aides plafonnées à 70 % du SMIC", c: ["retailleau"] },
+          { t: "Réduire de 30 % le nombre d'allocataires du RSA par un suivi renforcé, et une allocation familiale unique de 350 € dès le premier enfant", c: ["philippe"] },
+          { t: "Une allocation de 300 €, plus 250 € dès 15 heures de formation ou de recherche d'emploi, et des aides plafonnées à 70 % du SMIC", c: ["retailleau"] },
           { t: "Des charges patronales négatives pour embaucher les personnes au RSA depuis plus de deux ans", c: ["lisnard"] },
           { t: "Réserver les aides sociales aux Français, et 5 ans de travail en France pour les prestations de solidarité", c: ["lepen:2022"] },
           { t: "Une carte famille monoparentale, et des pensions alimentaires versées automatiquement et défiscalisées", c: ["attal"] }
@@ -450,12 +476,12 @@ window.QUIZ = {
       id: "energie", title: "Énergie et climat", icon: "⚡",
       evidence: {
         lepen: { q: "cesser les subventionnements à perte des énergies intermittentes", s: "MV" },
-        melenchon: { q: "Planifier la fermeture progressive des centrales nucléaires existantes en ne prolongeant pas au-delà de 60 ans", s: "VOT_MEL" },
+        melenchon: { q: "Planifier la fermeture progressive des centrales nucléaires existantes en ne prolongeant pas au-delà de 60 ans", s: "MEL_ENERGIE" },
         philippe: { q: "lancement de 8 réacteurs EPR supplémentaires en plus des 6 déjà prévus", s: "EP_ENERGIE" },
         glucksmann: { q: "On doit pérenniser le nucléaire. Il faut un programme de nouveaux réacteurs", s: "RFI_GL" },
         lisnard: { q: "Favoriser la production d’énergie décarbonée en s’appuyant sur le nucléaire.", s: "NE_REN" },
-        retailleau: { q: "Nous abrogerons immédiatement le volet électricité de la PPE 3", s: "VOT_RET" },
-        attal: { q: "Gabriel Attal veut sécuriser le programme de 14 EPR", s: "VOT_ATTAL", tag: "paraphrase" }
+        retailleau: { q: "Nous abrogerons immédiatement le volet électricité de la PPE 3", s: "RET_ELEC" },
+        attal: { q: "Gabriel Attal veut sécuriser le programme de 14 EPR", s: "ATTAL_ENERGIE" }
       },
       questions: [
         { id: "q31", step: "principe", text: "Face au changement climatique, quelle attitude adopter ?", options: [
@@ -485,7 +511,7 @@ window.QUIZ = {
       id: "securite", title: "Sécurité et justice", icon: "⚖️",
       evidence: {
         lepen: { q: "Atteindre 85 000 places de prison en 2027.", s: "RN22", tag: "2022" },
-        melenchon: { q: "Interdire les pistolets à impulsion électrique (tasers)", s: "VOT_MEL" },
+        melenchon: { q: "Interdire les pistolets à impulsion électrique (tasers)", s: "MEL_SECU" },
         philippe: { q: "Le rétablissement des peines planchers", s: "EP" },
         glucksmann: { q: "Faire renaître une police de proximité moderne, ancrée localement, centrée sur la prévention", s: "PP" },
         lisnard: { q: "un plan massif de remise à niveau de la police nationale", s: "NE_AMB" },
